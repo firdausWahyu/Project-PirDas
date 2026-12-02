@@ -8,8 +8,11 @@
     "scheme": "petfeederapp",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
-    },
+      "infoPlist": {
+        "NSAppTransportSecurity": { "NSAllowsLocalNetworking": true },
+        "NSLocalNetworkUsageDescription": "Aplikasi perlu terhubung ke alat pakan hewan di jaringan WiFi rumah."
+      }
+},
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
@@ -32,8 +35,8 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 76
         }
-      ]
-    ],
+      ],
+      ["expo-build-properties", { "android": { "usesCleartextTraffic": true } }]    ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
